@@ -6,6 +6,8 @@
 
 它解决的是一个很具体的痛点：很多视频已经被压过，再压一次可能体积不降反升。这个工具会先读取视频元数据，结合码率、分辨率、帧率、编码格式和短片采样结果判断压缩收益，尽量避免无意义的二次压缩。
 
+<img src="https://raw.githubusercontent.com/saidiaochan1234/video-extreme-compressor/media/usage-screenshot.png" alt="运行界面" width="800">
+
 ## 智能在哪里
 
 - 智能预检：用 `ffprobe` 读取视频时长、码率、分辨率、帧率和编码格式，先判断是否值得压缩。
